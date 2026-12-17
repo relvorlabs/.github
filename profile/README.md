@@ -1,19 +1,33 @@
 # Relvor Labs
 
-**Relvor Labs** (*Relvor Limited*) is a technology powerhouse engineering intelligent platforms and resilient digital infrastructure.
+**Intelligent platforms and resilient digital infrastructure.**
 
-Official Website: **[www.relvor.org](https://www.relvor.org)**
+Relvor Labs is the engineering and product lab of **Relvor Limited** (RC 10066924), incorporated in Lagos, Nigeria. We build calm, durable software systems around real everyday friction in housing, commerce, and operations.
 
-## Building Inside Relvor Labs
+---
 
-- **[Leja](https://leja.relvor.org)** — Property and living, in one clear record. Unifying property operators, landlords, and residents around clear records, rent and dues, and direct communication.
-- **[Laitstyles](https://dev.laitstyles.com)** — Curated Ọ̀kíríkà fashion, bought and delivered with trust. Giving independent sellers their own shops while protecting buyer payment until delivery confirmation.
+## Active Platforms
 
-## Connect
+- **[Leja](https://leja.relvor.org)** — Connected living and property infrastructure unifying property firms, landlords, and residents in one clear record for rent, dues, and direct communication.
+- **[Laitstyles](https://dev.laitstyles.com)** — Curated Ọ̀kíríkà fashion platform giving independent sellers their own shops while holding buyer payments safely until pickup, delivery, and item confirmation are complete.
 
-- Website: [https://www.relvor.org](https://www.relvor.org)
-- Explore Labs: [https://www.relvor.org/labs](https://www.relvor.org/labs)
-- About: [https://www.relvor.org/about](https://www.relvor.org/about)
-- Careers: [https://www.relvor.org/careers](https://www.relvor.org/careers)
-- Contact: [hello@relvor.org](mailto:hello@relvor.org) · [contact@relvor.org](mailto:contact@relvor.org)
-- Social: [X (@relvorlabs)](https://x.com/relvorlabs) · [LinkedIn](https://www.linkedin.com/company/relvorlabs) · [Instagram](https://instagram.com/relvorlabs)
+---
+
+## Official Channels & Verified Links
+
+- **Website:** [https://www.relvor.org](https://www.relvor.org)
+- **X (Twitter):** [@relvorlabs](https://x.com/relvorlabs)
+- **Instagram:** [@relvorlabs](https://www.instagram.com/relvorlabs/)
+- **LinkedIn:** [Relvor Limited / Relvor Labs](https://www.linkedin.com/company/relvorlabs)
+- **Crunchbase:** [Relvor Labs](https://www.crunchbase.com/organization/relvor-labs)
+- **GitHub:** [github.com/relvorlabs](https://github.com/relvorlabs)
+
+## Contact
+
+- General inquiries: hello@relvor.org
+- Partnerships & B2B: contact@relvor.org
+- Careers & builders: 	eam@relvor.org
+
+---
+
+<sub>© Relvor Limited (RC 10066924) · Lagos, Nigeria · [relvor.org](https://www.relvor.org)</sub>
